@@ -1,0 +1,621 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.first{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), rgba(0, 0, 0, 0.562)), url(./gf.jpg);
+    background-size: cover;
+
+}
+@media (max-width: 405px){
+  body{
+    .second2{
+  width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), rgba(0, 0, 0, 0.562)), url(./р.jpg);
+    background-size: cover;
+display: flex;
+align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.card1{
+  width: 300px;
+height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./F1...jpg);
+    background-size: cover;
+    background-position: center;
+    
+
+}
+.card-main1{
+width: 100%;
+height: 70%;
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+
+
+.card2{
+  width: 300px;
+height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./300slr...png);
+background-size: cover;
+    background-position: center;
+}
+.card-main2{
+width: 100%;
+height: 70%;
+align-items: center;
+display: flex;
+justify-content: center;
+
+}
+
+.card3{
+  width: 300px;
+height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./w124.jpg);
+background-size: cover;
+    background-position: center;
+}
+.card-main3{
+width: 100%;
+height: 70%;
+align-items: center;
+display: flex;
+justify-content: center;
+
+}
+
+.card4{
+  width: 300px;
+height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./g63.jpg);
+background-size: cover;
+    background-position: center;
+}
+.card-main4{
+width: 100%;
+height: 70%;
+align-items: center;
+display: flex;
+justify-content: center;
+}
+
+.card-footer{
+  width: 100%;
+height: 25%;
+ display: flex;
+align-items: center;
+justify-content: center;
+}
+.r{
+margin: 10px;
+width: 200%;
+padding: 10px 0px;
+border-radius: 25px;
+background-color: transparent;
+color: white;
+}
+.r:hover{
+
+transition: all .5s;
+  background-color: red;
+border-top-left-radius: 0px;
+}
+
+
+.e{
+margin: 10px;
+width: 200%;
+padding: 10px 0px;
+border-radius: 25px;
+background-color: transparent;
+color: white;
+}
+.e:hover{
+
+transition: all .5s; 
+ background-color: blue;
+border-top-right-radius: 0px;
+}
+
+
+.w{
+margin: 10px;
+width: 200%;
+padding: 10px 0px;
+border-radius: 25px;
+background-color: transparent;
+color: white;
+}
+.w:hover{
+background-color: green;
+border-bottom-left-radius: 0px;
+transition: all .5s
+}
+
+.q{
+margin: 10px;
+width: 200%;
+padding: 10px 0px;
+border-radius: 25px;
+background-color: transparent;
+color: white;
+}
+.q:hover{
+background-color: yellow;
+border-bottom-right-radius: 0px;
+transition: all .5s;
+color: black;
+}
+
+.card1:hover .a{
+ display: none;
+}
+.card2:hover .s{
+ display: none;}
+.card3:hover .d{
+ display: none;}
+.card4:hover .f{
+ display: none;}
+
+.card1:hover .z{
+display: block;
+}
+
+.card2:hover .x{
+display: block;
+}
+.card3:hover .c{
+display: block;
+}
+.card4:hover .v{
+display: block;
+}
+
+
+.a{
+text-align: center;
+text-transform: uppercase;
+color: white;
+}
+
+
+.s{
+text-transform: uppercase;
+color: white;
+text-align: center;
+}
+
+.d{
+
+text-transform: uppercase;
+color: white;
+text-align: center;
+}
+
+.f{
+
+text-transform: uppercase;
+color: white;
+text-align: center;
+
+}
+
+
+.z{
+display: none;
+
+color: white;
+text-align: center;
+}
+.x{
+
+color: white;
+display: none;
+
+text-align: center;
+}
+
+
+
+.c{
+
+
+
+
+color: white;
+text-align: center;
+
+
+display: none;
+
+
+}
+
+
+
+.v{
+
+
+
+
+
+
+display: none;
+color: white; 
+text-align: center;
+
+}
+
+
+
+
+.card1:hover{
+   background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./e4ec85e1346dfe7ecbc415cbab1c3e35.png);
+background-size: cover;
+    background-position: center;
+}
+
+
+.card2:hover{
+   background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./853d7b4fdc02449a8188beba270e77f5.jpg);
+background-size: cover;
+    background-position: center;
+}
+.card3:hover{
+ background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./cadabb5s-1920.jpg);
+background-size: cover;
+    background-position: center;
+}
+.card4:hover{
+   background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./g.jpg);
+background-size: cover;
+    background-position: center;
+}
+
+  }
+}
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.logo{
+    width: 200px;
+    cursor: pointer;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+font-size: 15px;
+text-transform: uppercase;
+}
+ul li a:hover{
+    color: red;
+}
+.content{
+        width: 100%;
+position: absolute;
+top: 40%;
+text-align: center;
+ 
+
+}
+.content p{
+    color: white;
+    margin: 30px;
+}
+.content h1{
+    color: black;
+    font-size: 35px;
+margin: 30px;
+
+
+}
+.content button{
+width: 200px;
+    padding: 15px 0px;
+border-radius: 25px;
+background-color: transparent;
+color: white;
+
+
+}
+.content button:hover{
+    background-color: rgb(108, 81, 233);
+    outline: none;
+    border: none;
+}
+.second{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), rgba(0, 0, 0, 0.562)), url(./salon\ mercedes.jpg);
+    background-size: cover;
+}
+
+
+
+
+
+
+
+.second2{
+  width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), rgba(0, 0, 0, 0.562)), url(./р.jpg);
+    background-size: cover;
+display: flex;
+align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.card1{
+  width: 300px;
+height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./F1...jpg);
+    background-size: cover;
+    background-position: center;
+    
+
+}
+.card-main1{
+width: 100%;
+height: 70%;
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+
+
+.card2{
+  width: 300px;
+height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./300slr...png);
+background-size: cover;
+    background-position: center;
+}
+.card-main2{
+width: 100%;
+height: 70%;
+align-items: center;
+display: flex;
+justify-content: center;
+
+}
+
+.card3{
+  width: 300px;
+height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./w124.jpg);
+background-size: cover;
+    background-position: center;
+}
+.card-main3{
+width: 100%;
+height: 70%;
+align-items: center;
+display: flex;
+justify-content: center;
+
+}
+
+.card4{
+  width: 300px;
+height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./g63.jpg);
+background-size: cover;
+    background-position: center;
+}
+.card-main4{
+width: 100%;
+height: 70%;
+align-items: center;
+display: flex;
+justify-content: center;
+}
+
+.card-footer{
+  width: 100%;
+height: 25%;
+ display: flex;
+align-items: center;
+justify-content: center;
+}
+.r{
+margin: 10px;
+width: 200%;
+padding: 10px 0px;
+border-radius: 25px;
+background-color: transparent;
+color: white;
+}
+.r:hover{
+
+transition: all .5s;
+  background-color: red;
+border-top-left-radius: 0px;
+}
+
+
+.e{
+margin: 10px;
+width: 200%;
+padding: 10px 0px;
+border-radius: 25px;
+background-color: transparent;
+color: white;
+}
+.e:hover{
+
+transition: all .5s; 
+ background-color: blue;
+border-top-right-radius: 0px;
+}
+
+
+.w{
+margin: 10px;
+width: 200%;
+padding: 10px 0px;
+border-radius: 25px;
+background-color: transparent;
+color: white;
+}
+.w:hover{
+background-color: green;
+border-bottom-left-radius: 0px;
+transition: all .5s
+}
+
+.q{
+margin: 10px;
+width: 200%;
+padding: 10px 0px;
+border-radius: 25px;
+background-color: transparent;
+color: white;
+}
+.q:hover{
+background-color: yellow;
+border-bottom-right-radius: 0px;
+transition: all .5s;
+color: black;
+}
+
+.card1:hover .a{
+ display: none;
+}
+.card2:hover .s{
+ display: none;}
+.card3:hover .d{
+ display: none;}
+.card4:hover .f{
+ display: none;}
+
+.card1:hover .z{
+display: block;
+}
+
+.card2:hover .x{
+display: block;
+}
+.card3:hover .c{
+display: block;
+}
+.card4:hover .v{
+display: block;
+}
+
+
+.a{
+text-align: center;
+text-transform: uppercase;
+color: white;
+}
+
+
+.s{
+text-transform: uppercase;
+color: white;
+text-align: center;
+}
+
+.d{
+
+text-transform: uppercase;
+color: white;
+text-align: center;
+}
+
+.f{
+
+text-transform: uppercase;
+color: white;
+text-align: center;
+
+}
+
+
+.z{
+display: none;
+
+color: white;
+text-align: center;
+}
+.x{
+
+color: white;
+display: none;
+
+text-align: center;
+}
+
+
+
+.c{
+
+
+
+
+color: white;
+text-align: center;
+
+
+display: none;
+
+
+}
+
+
+
+.v{
+
+Firdavs, [01.08.2025 10:23]
+display: none;
+color: white; 
+text-align: center;
+
+}
+
+
+
+
+.card1:hover{
+   background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./e4ec85e1346dfe7ecbc415cbab1c3e35.png);
+background-size: cover;
+    background-position: center;
+}
+
+
+.card2:hover{
+   background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./853d7b4fdc02449a8188beba270e77f5.jpg);
+background-size: cover;
+    background-position: center;
+}
+.card3:hover{
+ background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./cadabb5s-1920.jpg);
+background-size: cover;
+    background-position: center;
+}
+.card4:hover{
+   background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./g.jpg);
+background-size: cover;
+    background-position: center;
+} 
